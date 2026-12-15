@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>战锤40k中文索引</title>
+<meta name="claude:search" content="战锤40k中文百科索引：从科技黑暗时代到M42的时间线、三十个重大事件、全部二十个原体与军团、混沌与异形势力、帝国军种，以及无畏、武器、动力甲、载具、泰坦等装备表。可中英文搜索、筛选、条目互链，设定分歧单独标出各自出处。羊皮纸与帝国深红配色，类似维基百科的设定资料站。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ece3cf,#14100e);--card:light-dark(#f6f0e2,#1e1815);--ink:light-dark(#1b1512,#ecdfc9);--mute:light-dark(#5e5248,#a8998a);--red:light-dark(#7a1416,#d0494b);--brass:light-dark(#8a6a26,#c9a45a);--line:light-dark(#d4c7ab,#3a302a);--band:#5c0f12}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif SC",serif;line-height:1.15;margin:0 0 .4em}
+a{color:var(--red)}button,input{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.tag{display:inline-block;font-size:13px;padding:1px 8px;border:1px solid var(--line);border-radius:3px;color:var(--mute);margin:0 4px 4px 0;text-decoration:none}
+a.tag:hover{border-color:var(--brass);color:var(--ink)}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#f3e6cf}
+.top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding-block:14px}
+.logo{font-family:"Noto Serif SC",serif;font-weight:900;font-size:22px;color:#f3e6cf;text-decoration:none;flex:none}
+#q{flex:1 1 240px;min-height:44px;font-size:16px;padding:8px 14px;border:1px solid #8b3a3c;background:#3d0a0c;color:#f3e6cf;border-radius:4px}
+#q::placeholder{color:#c9a9a0}#q:focus{outline:2px solid #c9a45a}
+nav{display:flex;gap:2px;overflow-x:auto;padding-bottom:0}
+nav a{flex:none;color:#f3e6cf;text-decoration:none;padding:10px 13px;border-radius:4px 4px 0 0;font-weight:600}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+nav a:focus-visible{outline:2px solid #c9a45a}
+</style>
+<header>
+  <div class="wrap top">
+    <a class="logo" href="#home">战锤40k 中文索引</a>
+    <input id="q" type="search" placeholder="搜索：中文或英文，如 荷鲁斯 / Horus / 无畏 / Land Raider" aria-label="全站搜索" autocomplete="off">
+  </div>
+  <nav class="wrap" id="nav">
+    <a href="#home">首页</a><a href="#timeline">时间线</a><a href="#events">重大事件</a><a href="#legions">原体与军团</a><a href="#factions">势力</a><a href="#branches">帝国军种</a><a href="#gear">装备</a><a href="#disputes">设定分歧</a>
+  </nav>
+</header>
+
+<style>
+main{padding:24px 0 60px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding:12px 0 28px}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.05}
+.hero p{max-width:34em;color:var(--mute)}
+.eras{display:grid;gap:6px}
+.era{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:center;text-decoration:none;color:var(--ink)}
+.era b{font:600 13px "Noto Sans SC";color:var(--mute);text-align:right}
+.era span{display:flex;justify-content:space-between;padding:12px 14px;border-radius:3px;color:#f6ecd8;font-weight:600}
+.era span i{font-style:normal;opacity:.75;font-weight:400;font-size:14px}
+.era:hover span,.era:focus-visible span{outline:2px solid var(--brass)}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin-top:22px}
+.stats a{display:block;text-decoration:none;color:var(--ink);border-top:3px solid var(--red);padding-top:8px}
+.stats b{display:block;font:900 34px/1 "Noto Serif SC",serif}
+.stats span{font-size:14px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;text-decoration:none;color:var(--ink);display:block}
+a.card:hover,a.card:focus-visible{border-color:var(--brass);outline:none}
+.card h3{font-size:20px}.card p{margin:.3em 0;font-size:15px}
+.mute{color:var(--mute)}
+.sec{margin-top:36px}.sec>h2{font-size:28px;border-bottom:2px solid var(--red);padding-bottom:6px}
+.vt{font-size:clamp(30px,4vw,40px)}
+.intro{max-width:66ch;color:var(--mute);margin:-4px 0 20px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+</style>
+<main class="wrap" id="view"><p class="mute">正在载入数据……</p></main>
+
+<style>
+.tl{position:relative;margin-left:8px;border-left:3px solid var(--red);padding-left:24px}
+.tl-h{font:900 20px "Noto Serif SC",serif;margin:8px 0 14px -24px;padding:6px 12px;color:#f6ecd8;border-radius:0 3px 3px 0;display:inline-block}
+.tl-i{position:relative;padding:2px 0 22px}
+.tl-i::before{content:"";position:absolute;left:-33px;top:9px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+.tl-d{font:600 14px "Noto Sans SC";color:var(--brass)}
+.tl-i h3{font-size:19px;margin:.1em 0 .2em}
+.tl-i p{margin:0;max-width:66ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.chip{min-height:44px;padding:8px 16px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:22px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#f6ecd8}
+.chip:focus-visible{outline:2px solid var(--brass)}
+.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.lc{display:grid;grid-template-rows:auto 1fr;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.lc:hover,.lc:focus-visible{border-color:var(--brass);outline:none}
+.portrait{aspect-ratio:1248/1824;display:grid;place-items:center;position:relative;color:#f6ecd8;text-align:center;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.portrait .num{font:900 60px/1 "Noto Serif SC",serif;text-shadow:0 2px 12px #0008}
+.portrait .ph{position:absolute;bottom:10px;left:0;right:0;font-size:13px;opacity:.85}
+.lc .body{padding:12px 14px}
+.lc h3{font-size:18px;margin:0}.lc .en{font-size:13px;color:var(--mute)}
+.badge{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:3px;margin:6px 6px 0 0}
+.loyal{background:#1d4e7a;color:#fff}.traitor{background:#6b1012;color:#fff}.lost{background:#555;color:#fff}.dp{background:var(--brass);color:#fff}
+.det{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:32px}
+.det .portrait{border-radius:6px}
+.facts{display:grid;grid-template-columns:7.5em 1fr;gap:6px 14px;margin:16px 0 22px;font-size:15px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.facts dt{color:var(--mute)}.facts dd{margin:0}
+.prose p{max-width:68ch}
+.dispute{border:2px dashed var(--brass);border-radius:6px;padding:14px 16px;margin:20px 0;background:var(--card);max-width:72ch}
+.dispute h4{margin:0 0 8px;font-size:17px;color:var(--brass)}
+.dispute ol{margin:0;padding-left:1.3em}.dispute li{margin:0 0 10px}
+.src{display:block;font-size:13px;color:var(--mute)}
+.q{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--brass);color:var(--brass);border-radius:3px;margin-left:6px}
+.back{display:inline-block;margin-bottom:14px;min-height:44px;line-height:44px}
+.rel{margin-top:18px}.rel b{font-size:14px;color:var(--mute);margin-right:6px}
+@media(max-width:760px){.det{grid-template-columns:1fr}.det .portrait{max-width:300px}}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:start;vertical-align:top}
+th{font-family:"Noto Serif SC",serif;background:var(--band);color:#f3e6cf;font-weight:600}
+td small{display:block;color:var(--mute)}
+td a{text-decoration:none;font-weight:600}
+.res a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.res a:hover b,.res a:focus-visible b{color:var(--red)}
+.res em{font-style:normal;font-size:13px;color:var(--brass);margin-right:8px}
+.res small{display:block;color:var(--mute);font-size:14px}
+.fh{font-size:22px;margin:28px 0 12px}
+.toggle{display:flex;gap:8px;margin-bottom:16px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<footer class="wrap" style="padding:24px 20px 40px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)">
+非官方同人整理。Warhammer 40,000 及相关名称归 Games Workshop 所有；文字为概述，不含官方原文与官方图片。带“约”的年份是常见说法，不同出版物之间可能不一致；装备的具体可选项以当前版本规则书为准。出处标有“卷次待核”的，表示说法确实存在，但具体出自哪一本还需要核对。
+</footer>
+
+<script src="data.js"></script>
+<script>
+{
+const D=window.D;
+const V=document.getElementById('view'),Q=document.getElementById('q');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=id=>D.LEG.find(x=>x.id===id),E=id=>D.EV.find(x=>x.id===id),F=id=>D.FAC.find(x=>x.id===id),B=id=>D.BR.find(x=>x.id===id);
+const IMG=D.IMG||{};
+const legLinks=a=>(a||[]).map(id=>`<a class="tag" href="#legion-${id}">${esc(L(id).n)} ${esc(L(id).name)}</a>`).join('');
+const evLinks=a=>(a||[]).map(id=>`<a class="tag" href="#event-${id}">${esc(E(id).t)}</a>`).join('');
+const facLinks=a=>(a||[]).map(id=>`<a class="tag" href="#faction-${id}">${esc(F(id).name)}</a>`).join('');
+const rel=(lbl,html)=>html?`<div class="rel"><b>${lbl}</b>${html}</div>`:'';
+const disp=a=>(a||[]).map(d=>`<div class="dispute"><h4>设定分歧：${esc(d.topic)}</h4><ol>${d.v.map(v=>`<li>${esc(v.c)}<span class="src">出处：${v.u?`<a href="${esc(v.u)}">${esc(v.s)}</a>`:esc(v.s)}${v.q?'<span class="q">卷次待核</span>':''}</span></li>`).join('')}</ol></div>`).join('');
+const badge=s=>`<span class="badge ${s}">${{loyal:'忠诚',traitor:'叛变',lost:'被抹除'}[s]}</span>`;
+const portrait=l=>`<div class="portrait" style="background:linear-gradient(160deg,${l.col},#0d0a09)">${IMG[l.id]?`<img src="${esc(IMG[l.id])}" alt="${esc(l.pr)}立绘" loading="lazy">`:`<div class="num">${esc(l.n)}</div><div class="ph">立绘位</div>`}</div>`;
+const paras=a=>(Array.isArray(a)?a:[a]).map(p=>`<p>${esc(p)}</p>`).join('');
+const chips=(key,opts)=>`<div class="filters">${opts.map(([k,v])=>`<button class="chip" data-f="${key}" data-v="${k}" aria-pressed="${filt[key]===k}">${esc(v)}</button>`).join('')}</div>`;
+let filt={tl:'all',lg:'all',lv:'cards',gear:'dread',fac:'all'};
+try{const s=JSON.parse(localStorage.getItem('wh40k-filt')||'{}');Object.assign(filt,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('wh40k-filt',JSON.stringify(filt))}catch(e){}};
+const allDisp=[...D.LEG.filter(x=>x.disp).map(x=>({h:'#legion-'+x.id,t:x.n+' '+x.name,d:x.disp})),...D.EV.filter(x=>x.disp).map(x=>({h:'#event-'+x.id,t:x.t,d:x.disp}))];
+
+const views={
+ home:()=>`<section class="hero"><div><h1>一万年的战争，<br>按图索骥</h1><p>按时代浏览帝国史，点开任意一个军团或事件，就能看到相关的原体、战役和势力，以及不同出版物之间说法不一的地方。顶部的搜索框中英文都能搜。</p>
+ <div class="stats">${[['#legions',D.LEG.length,'个军团'],['#timeline',D.TL.length,'个时间节点'],['#events',D.EV.length,'个重大事件'],['#gear',D.G.length,'件装备'],['#disputes',allDisp.length,'处设定分歧']].map(c=>`<a href="${c[0]}"><b>${c[1]}</b><span>${c[2]}</span></a>`).join('')}</div></div>
+ <div class="eras" aria-label="时代">${D.ERAS.map(e=>`<a class="era" href="#timeline" data-era="${e.id}"><b>${e.d}</b><span style="background:${e.c}">${e.name}<i>${D.TL.filter(t=>t.era===e.id).length} 条</i></span></a>`).join('')}</div></section>
+ <section class="sec"><h2>最新剧情（2026）</h2><div class="grid">${['500','armageddon4','arks'].map(id=>{const e=E(id);return `<a class="card" href="#event-${id}"><span class="tag">${esc(e.d)}</span><h3>${esc(e.t)}</h3><p class="mute">${esc(e.p[0].slice(0,70))}…</p></a>`}).join('')}</div></section>`,
+ timeline:()=>`<h2 class="vt">时间线</h2><p class="intro">从人类的黄金时代到M42。年份写法“014.M31”指第31个千年的第14年。</p>
+ ${chips('tl',[['all','全部'],...D.ERAS.map(e=>[e.id,e.name])])}
+ <div class="tl">${D.ERAS.filter(e=>filt.tl==='all'||e.id===filt.tl).map(e=>`<div class="tl-h" style="background:${e.c}">${esc(e.name)} · ${esc(e.d)}</div>${D.TL.filter(i=>i.era===e.id).map(i=>`<div class="tl-i"><div class="tl-d">${esc(i.d)}</div><h3>${esc(i.t)}</h3><p>${esc(i.p)}</p><div style="margin-top:6px">${evLinks(i.e)}${legLinks(i.l)}${facLinks(i.f)}</div></div>`).join('')}`).join('')}</div>`,
+ events:()=>`<h2 class="vt">重大事件</h2><p class="intro">按时间顺序排列。标有“含设定分歧”的条目，不同出版物之间有不同说法。</p><div class="grid">${D.EV.map(e=>`<a class="card" href="#event-${e.id}"><span class="tag">${esc(e.d)}</span><h3>${esc(e.t)}</h3><p class="mute">${esc(e.en)}</p>${e.disp?'<span class="badge dp">含设定分歧</span>':''}</a>`).join('')}</div>`,
+ legions:()=>{const list=D.LEG.filter(l=>filt.lg==='all'||l.st===filt.lg);return `<h2 class="vt">原体与军团</h2><p class="intro">二十个初创军团，其中九个在荷鲁斯之乱中叛变，两个的记录被彻底抹除。</p>
+ ${chips('lg',[['all','全部'],['loyal','忠诚'],['traitor','叛变'],['lost','被抹除']])}
+ <div class="toggle">${[['cards','卡片'],['table','对照表']].map(([k,v])=>`<button class="chip" data-f="lv" data-v="${k}" aria-pressed="${filt.lv===k}">${v}</button>`).join('')}</div>
+ ${filt.lv==='table'?`<table class="stack"><thead><tr><th>编号</th><th>军团</th><th>原体</th><th>母星</th><th>阵营</th><th>原体现状</th></tr></thead><tbody>${list.map(l=>`<tr><td>${esc(l.n)}</td><td><a href="#legion-${l.id}">${esc(l.name)}</a><small>${esc(l.en)}</small></td><td>${esc(l.pr)}<small>${esc(l.pren)}</small></td><td>${esc(l.home)}</td><td>${badge(l.st)}${l.god?`<small>${esc(l.god)}</small>`:''}</td><td>${esc(l.now)}</td></tr>`).join('')}</tbody></table>`
+ :`<div class="lg">${list.map(l=>`<a class="lc" href="#legion-${l.id}">${portrait(l)}<div class="body"><h3>${esc(l.n)} · ${esc(l.name)}</h3><div class="en">${esc(l.en)}</div><div>${esc(l.pr)}</div>${badge(l.st)}${l.disp?'<span class="badge dp">分歧</span>':''}</div></a>`).join('')}</div>`}`},
+ factions:()=>`<h2 class="vt">势力</h2><p class="intro">帝国的主要敌人：混沌诸神，以及银河中的各个异形种族。</p>
+ ${chips('fac',[['all','全部'],['混沌','混沌'],['异形','异形']])}
+ ${['混沌','异形'].filter(g=>filt.fac==='all'||filt.fac===g).map(g=>`<h3 class="fh">${g}</h3><div class="grid">${D.FAC.filter(f=>f.g===g).map(f=>`<a class="card" href="#faction-${f.id}"><h3>${esc(f.name)}</h3><p class="mute">${esc(f.en)}</p><p>${esc(f.p)}</p></a>`).join('')}</div>`).join('')}`,
+ branches:()=>`<h2 class="vt">帝国军种</h2><p class="intro">帝国的武装与关键机构。带“装备”链接的军种，可以直接跳到对应的装备表。</p><div class="grid">${D.BR.map(b=>`<div class="card" id="br-${b.id}"><h3>${esc(b.name)}</h3><p class="mute">${esc(b.en)}</p><p>${esc(b.p)}</p><p class="mute" style="font-size:14px">编制：${esc(b.org)}</p>${(b.g||[]).map(c=>`<a class="tag" href="#gear-${c}">装备：${esc(D.GCAT.find(x=>x.id===c).name)} →</a>`).join('')}</div>`).join('')}</div>`,
+ gear:()=>{const cat=D.GCAT.find(c=>c.id===filt.gear)||D.GCAT[0];const rows=D.G.filter(g=>g.c===cat.id);return `<h2 class="vt">装备</h2><p class="intro">按军种分类。武器组合列的是常见配置，具体可选项以当前版本规则书为准。</p>
+ ${chips('gear',D.GCAT.map(c=>[c.id,c.name+' ('+D.G.filter(g=>g.c===c.id).length+')']))}
+ <table class="stack"><thead><tr><th>名称</th><th>时期</th><th>定位</th><th>配置与说明</th></tr></thead><tbody>${rows.map(d=>`<tr id="g-${esc(d.en.replace(/\W+/g,'-'))}"><td><b>${esc(d.n)}</b><small>${esc(d.en)}</small></td><td>${esc(d.era)}</td><td>${esc(d.role)}</td><td>${esc(d.w)}</td></tr>`).join('')}</tbody></table>`},
+ disputes:()=>`<h2 class="vt">设定分歧</h2><p class="intro">战锤的设定经过几十年的改写，不同年代的规则书和小说之间常有出入。这里把已收录的分歧集中列出，每种说法后面都注明了出处。</p>${allDisp.map(x=>`<h3 class="fh"><a href="${x.h}">${esc(x.t)}</a></h3>${disp(x.d)}`).join('')}`
+};
+const legion=l=>`<a class="back" href="#legions">← 返回军团列表</a><div class="det">${portrait(l)}<div><h2 style="font-size:clamp(30px,4vw,42px)">${esc(l.n)} · ${esc(l.name)}</h2><div class="mute">${esc(l.en)}${l.alt?' · 别名 '+esc(l.alt):''}</div>${badge(l.st)}
+ <dl class="facts"><dt>原体</dt><dd>${esc(l.pr)}（${esc(l.pren)}）</dd><dt>母星</dt><dd>${esc(l.home)}</dd><dt>涂装</dt><dd>${esc(l.colors)}</dd>${l.god?`<dt>信仰</dt><dd>${esc(l.god)}</dd>`:''}<dt>荷鲁斯之乱</dt><dd>${esc(l.heresy)}</dd><dt>原体现状</dt><dd>${esc(l.now)}</dd><dt>知名人物</dt><dd>${esc(l.people)}</dd><dt>主要后继</dt><dd>${esc(l.succ)}</dd></dl>
+ <div class="prose">${paras(l.p)}</div>${disp(l.disp)}${rel('相关事件',evLinks(l.e))}${rel('信仰之神',facLinks(D.FAC.filter(f=>(f.l||[]).includes(l.id)).map(f=>f.id)))}</div></div>`;
+const event=e=>`<a class="back" href="#events">← 返回事件列表</a><h2 style="font-size:clamp(30px,4vw,42px)">${esc(e.t)}</h2><div class="mute">${esc(e.en)} · ${esc(e.d)}</div><div class="prose">${paras(e.p)}</div>${e.u?`<p class="mute" style="font-size:14px">参考：<a href="${esc(e.u)}">Warhammer Community 官方介绍</a></p>`:''}${disp(e.disp)}${rel('相关军团',legLinks(e.l))}${rel('相关势力',facLinks(e.f))}`;
+const faction=f=>`<a class="back" href="#factions">← 返回势力列表</a><h2 style="font-size:clamp(30px,4vw,42px)">${esc(f.name)}</h2><div class="mute">${esc(f.en)} · ${esc(f.g)}</div><div class="prose">${paras(f.p)}</div>${rel('相关军团',legLinks(f.l))}${rel('相关事件',evLinks([...(f.e||[]),...D.EV.filter(e=>(e.f||[]).includes(f.id)).map(e=>e.id)].filter((v,i,a)=>a.indexOf(v)===i)))}`;
+
+/* 搜索 */
+const IDX=[
+ ...D.LEG.map(l=>({k:'军团',t:`${l.n} ${l.name}`,s:l.pr+' · '+l.en,h:'#legion-'+l.id,x:[l.name,l.en,l.alt,l.pr,l.pren,l.home,l.god,l.people,l.succ,l.heresy,...l.p].join(' ')})),
+ ...D.EV.map(e=>({k:'事件',t:e.t,s:e.d+' · '+e.en,h:'#event-'+e.id,x:[e.t,e.en,...e.p].join(' ')})),
+ ...D.FAC.map(f=>({k:'势力',t:f.name,s:f.en,h:'#faction-'+f.id,x:[f.name,f.en,f.p].join(' ')})),
+ ...D.BR.map(b=>({k:'军种',t:b.name,s:b.en,h:'#branches',x:[b.name,b.en,b.p,b.org].join(' ')})),
+ ...D.G.map(d=>({k:'装备',t:d.n,s:d.en+' · '+D.GCAT.find(c=>c.id===d.c).name,h:'#gear-'+d.c,x:[d.n,d.en,d.role,d.w,d.c==='dread'?'无畏 dreadnought':''].join(' ')})),
+ ...D.TL.map(i=>({k:'时间线',t:i.t,s:i.d,h:'#timeline',x:[i.t,i.p,i.d].join(' ')}))
+];
+function search(q){
+ const terms=q.trim().toLowerCase().split(/\s+/);
+ const r=IDX.filter(i=>{const x=i.x.toLowerCase()+' '+i.t.toLowerCase();return terms.every(t=>x.includes(t))});
+ V.innerHTML=`<h2 class="vt">搜索“${esc(q)}”</h2><p class="mute">${r.length} 条结果</p><div class="res">${r.map(i=>`<a href="${i.h}"><em>${i.k}</em><b>${esc(i.t)}</b><small>${esc(i.s)}</small></a>`).join('')||'<p>没有找到，换个关键词试试（中英文都可以）。</p>'}</div>`;
+ markNav('');
+}
+Q.addEventListener('input',()=>Q.value.trim()?search(Q.value):route());
+
+/* 路由 */
+function markNav(base){for(const a of document.querySelectorAll('#nav a'))a.getAttribute('href')==='#'+base?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}
+function route(){
+ const h=location.hash.slice(1)||'home';let base=h;
+ const m=h.match(/^(legion|event|faction|gear)-(.+)$/);
+ if(m&&m[1]==='legion'&&L(m[2])){V.innerHTML=legion(L(m[2]));base='legions'}
+ else if(m&&m[1]==='event'&&E(m[2])){V.innerHTML=event(E(m[2]));base='events'}
+ else if(m&&m[1]==='faction'&&F(m[2])){V.innerHTML=faction(F(m[2]));base='factions'}
+ else if(m&&m[1]==='gear'&&D.GCAT.some(c=>c.id===m[2])){filt.gear=m[2];V.innerHTML=views.gear();base='gear'}
+ else{base=views[h]?h:'home';V.innerHTML=views[base]()}
+ markNav(base);
+}
+window.addEventListener('hashchange',()=>{Q.value='';route();scrollTo(0,0)});
+V.addEventListener('click',ev=>{
+ const b=ev.target.closest('.chip');
+ if(b){filt[b.dataset.f]=b.dataset.v;save();if(b.dataset.f==='gear'&&location.hash.startsWith('#gear-')){history.replaceState(null,'','#gear');}route();return}
+ const er=ev.target.closest('.era');if(er){filt.tl=er.dataset.era;save()}
+});
+route();
+}
+</script>
+</body>
+</html>
