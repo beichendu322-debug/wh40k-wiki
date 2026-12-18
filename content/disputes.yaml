@@ -1,0 +1,59 @@
+- id: disp-1
+  entry_slug: legion-i
+  entry_title: I · 暗黑天使
+  topic: 狮王在荷鲁斯之乱后去了哪里？
+  claims:
+    - claim: 他在卡利班毁灭时重伤，被“暗中守望者”带进巨石要塞深处沉睡。这长期是核心圈子内部流传的说法。
+      source: "多版《Codex: Dark Angels》背景章节"
+      needs_verification: false
+    - claim: 他在一片森林中醒来，在林间路径中徘徊了很久，最终回到银河加入帝国的战事。
+      source: "Arks of Omen: The Lion（2023）；Mike Brooks《The Lion: Son of the Forest》（2023）"
+      needs_verification: false
+- id: disp-2
+  entry_slug: legion-xiii
+  entry_title: XIII · 极限战士
+  topic: “五百世界”真的有五百颗星球吗？
+  claims:
+    - claim: 这个称号可以追溯到荷鲁斯之乱时期。当时这片领地覆盖了极限星区（Ultima Segmentum）东缘的大片区域。
+      source: "Warhammer Community《500 Worlds: Titus – Are there really 500 worlds…》（2026）"
+      url: https://www.warhammer-community.com/en-gb/articles/xwfy1vuo/500-worlds-titus-are-there-really-500-worlds-in-the-realm-of-ultramar/
+      needs_verification: false
+    - claim: 此后一万年间领土不断流失，到无畏远征开始时，实际范围已远小于这个名号。“五百世界”更多是一种传统叫法。
+      source: "同一战役书的背景解读（500 Worlds: Titus，2026）"
+      needs_verification: false
+- id: disp-3
+  entry_slug: legion-xvi
+  entry_title: XVI · 荷鲁斯之子
+  topic: 阿巴顿的身世
+  claims:
+    - claim: 早期背景中有过一种说法：阿巴顿可能是荷鲁斯的克隆体，所以长得像荷鲁斯，又受荷鲁斯器重。
+      source: 早期混沌背景资料（第二、三版时期）
+      needs_verification: true
+    - claim: 后来的小说把他写成来自克苏尼亚的普通人，后来才被选入军团，并没有采用克隆体的说法。
+      source: 黑图书馆《荷鲁斯之乱》系列与 Aaron Dembski-Bowden《The Talon of Horus》（2016）
+      needs_verification: false
+- id: disp-4
+  entry_slug: legion-xx
+  entry_title: XX · 阿尔法军团
+  topic: 阿尔法瑞斯是怎么死的？
+  claims:
+    - claim: 大清洗期间，基里曼在埃斯克拉多亲手击杀了阿尔法瑞斯。
+      source: "《Index Astartes: Alpha Legion》（White Dwarf 专栏，2000年代初）"
+      needs_verification: false
+    - claim: 后来的荷鲁斯之乱出版物让阿尔法瑞斯在泰拉之围前于冥王星死在多恩手下，被基里曼杀死的变成了另一位双胞胎（或干脆是替身）。
+      source: Forge World《荷鲁斯之乱》背景书
+      needs_verification: true
+    - claim: “双胞胎”的设定本身也是后来加入的。
+      source: Dan Abnett《Legion》（2008）
+      needs_verification: false
+- id: disp-5
+  entry_slug: event-cadia
+  entry_title: 第十三次黑色远征 · 凯迪亚陷落
+  topic: 第十三次黑色远征的结局
+  claims:
+    - claim: 2003年的全球战役以“大量混沌军队冲出恐惧之眼”收场，凯迪亚仍在帝国手中，远征没有明确的结局。
+      source: "Codex: Eye of Terror 与 2003 年“恐惧之眼”全球战役"
+      needs_verification: false
+    - claim: 2017年的新剧情直接写成凯迪亚陷落，紧接着大裂隙形成，故事随之进入M42。
+      source: "Gathering Storm I: Fall of Cadia（2017）"
+      needs_verification: false

@@ -1,0 +1,142 @@
+- slug: factions
+  name: 势力与组织
+  name_en: Factions & Organizations
+  description: 银河系内的主要政权、阵营、军种与军团。
+  sort_order: 10
+- slug: imperium
+  name: 人类帝国
+  name_en: Imperium of Man
+  parent: factions
+  description: 帝皇建立的人类银河帝国及其下属军事与行政机构。
+  sort_order: 11
+- slug: imperium-branches
+  name: 帝国军种与机构
+  name_en: Imperial Branches
+  parent: imperium
+  description: 帝国的武装力量、审判与行政机构。
+  sort_order: 12
+- slug: legions-loyal
+  name: 忠诚初创军团
+  name_en: Loyalist First Founding Legions
+  parent: imperium
+  description: 在荷鲁斯之乱中忠于帝皇的九支初创星际战士军团。
+  sort_order: 13
+- slug: chaos
+  name: 混沌
+  name_en: Chaos
+  parent: factions
+  description: 亚空间混沌诸神及其堕落军团。
+  sort_order: 14
+- slug: chaos-gods
+  name: 混沌诸神
+  name_en: Chaos Gods
+  parent: chaos
+  description: 亚空间中的主要混沌神明与混沌不分信仰。
+  sort_order: 15
+- slug: legions-traitor
+  name: 叛变军团
+  name_en: Traitor Legions
+  parent: chaos
+  description: 在荷鲁斯之乱中叛变的九支星际战士军团。
+  sort_order: 16
+- slug: legions-lost
+  name: 被抹除的军团
+  name_en: Lost Legions
+  parent: factions
+  description: 大远征期间从帝国档案中彻底删除的两支初创军团。
+  sort_order: 17
+- slug: xenos
+  name: 异形种族
+  name_en: Xenos
+  parent: factions
+  description: 银河系中除人类与混沌外的各大外星种族。
+  sort_order: 18
+- slug: events
+  name: 历史与事件
+  name_en: History & Events
+  description: 从科技黑暗时代至 M42 裂隙时代的重大战役与转折点。
+  sort_order: 20
+- slug: events-early
+  name: 大远征及之前事件
+  name_en: Pre-Heresy Events
+  parent: events
+  description: 灵族陨落、统一战争与大远征时期事件。
+  sort_order: 21
+- slug: events-heresy
+  name: 荷鲁斯之乱事件
+  name_en: Horus Heresy Events
+  parent: events
+  description: 导致帝国分裂的银河内战关键节点。
+  sort_order: 22
+- slug: events-imperium
+  name: 帝国万年事件
+  name_en: Age of the Imperium Events
+  parent: events
+  description: M31 至 M41 期间的重大远征与战争。
+  sort_order: 23
+- slug: events-m42
+  name: 裂隙时代（M42）事件
+  name_en: Era Indomitus Events
+  parent: events
+  description: 凯迪亚陷落、大裂隙开启后的最新剧情。
+  sort_order: 24
+- slug: gear
+  name: 装备与载具
+  name_en: Equipment & Vehicles
+  description: 帝国各军种的无畏机甲、单兵武器、动力甲、装甲载具与泰坦。
+  sort_order: 30
+- slug: gear-dread
+  name: 星际战士 · 无畏
+  name_en: Space Marine Dreadnoughts
+  parent: gear
+  sort_order: 31
+- slug: gear-weapon
+  name: 星际战士 · 武器
+  name_en: Space Marine Weapons
+  parent: gear
+  sort_order: 32
+- slug: gear-armour
+  name: 星际战士 · 动力甲
+  name_en: Power & Terminator Armour
+  parent: gear
+  sort_order: 33
+- slug: gear-vehicle
+  name: 星际战士 · 载具
+  name_en: Space Marine Vehicles
+  parent: gear
+  sort_order: 34
+- slug: gear-militarum
+  name: 星界军装备
+  name_en: Astra Militarum Equipment
+  parent: gear
+  sort_order: 35
+- slug: gear-custodes
+  name: 帝皇禁军装备
+  name_en: Adeptus Custodes Equipment
+  parent: gear
+  sort_order: 36
+- slug: gear-sororitas
+  name: 战斗修女装备
+  name_en: Adepta Sororitas Equipment
+  parent: gear
+  sort_order: 37
+- slug: gear-titan
+  name: 泰坦级战争机器
+  name_en: Imperial Titans
+  parent: gear
+  sort_order: 38
+- slug: maintenance
+  name: 维基考据与维护
+  name_en: Canon & Maintenance
+  description: 收录存在不同出版物说法的条目与待核条目。
+  sort_order: 90
+- slug: disputes-cat
+  name: 含设定分歧条目
+  name_en: Entries with Canon Disputes
+  parent: maintenance
+  sort_order: 91
+- slug: needs-citation
+  name: 卷次待核条目
+  name_en: Entries Needing Citation
+  parent: maintenance
+  sort_order: 92

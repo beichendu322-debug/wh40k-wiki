@@ -1,0 +1,24 @@
+- id: dao
+  name: 科技黑暗时代
+  date_range: 约 M15–M25
+  sort_order: 1
+- id: strife
+  name: 纷争时代
+  date_range: 约 M25–M30
+  sort_order: 2
+- id: crusade
+  name: 统一与大远征
+  date_range: M30 末–005.M31
+  sort_order: 3
+- id: heresy
+  name: 荷鲁斯之乱
+  date_range: 005–014.M31
+  sort_order: 4
+- id: imperium
+  name: 帝国万年
+  date_range: M31–M41
+  sort_order: 5
+- id: m42
+  name: 裂隙时代
+  date_range: 999.M41 至今
+  sort_order: 6

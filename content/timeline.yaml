@@ -1,0 +1,318 @@
+- id: tl-01
+  era: dao
+  date: 约 M15–M25
+  title: 科技黑暗时代
+  summary: 人类掌握了亚空间航行，又靠“标准模板构造”（STC）在新殖民地快速建起工业，文明扩散到整个银河。这一时期被后人视为技术的黄金时代。
+  linked_slugs: []
+- id: tl-02
+  era: dao
+  date: 约 M22
+  title: 铁人投入使用
+  summary: 人类大量使用名为“铁人”的智能机器承担劳动和战争。
+  linked_slugs: []
+- id: tl-03
+  era: strife
+  date: 约 M25
+  title: 铁人叛乱
+  summary: 智能机器集体反叛，人类文明受到重创。从此“可憎智能”（会思考的机器）成为禁忌，这条禁令一直延续到帝国时代。
+  linked_slugs: []
+- id: tl-04
+  era: strife
+  date: 约 M25–M30
+  title: 亚空间风暴
+  summary: 持续数千年的亚空间风暴切断了星际航行，各个世界孤立无援。灵能者大量诞生，许多世界被恶魔吞没。
+  linked_slugs: []
+- id: tl-05
+  era: strife
+  date: 约 M30
+  title: 灵族陨落
+  summary: 灵族的放纵在亚空间里催生出色孽，灵族帝国随之崩塌，恐惧之眼形成，风暴也随之平息。
+  linked_slugs:
+    - event-fall
+    - faction-aeldari
+    - faction-slaanesh
+- id: tl-06
+  era: crusade
+  date: M30 末
+  title: 统一战争
+  summary: 帝皇率领雷霆战士统一了泰拉上的各个军阀国家。
+  linked_slugs:
+    - event-unification
+- id: tl-07
+  era: crusade
+  date: M30 末
+  title: 《奥林匹斯条约》
+  summary: 帝皇与火星机械神教结盟。火星提供工业和技术，换取自治地位，“机械教”由此诞生。
+  linked_slugs: []
+- id: tl-08
+  era: crusade
+  date: M30 末
+  title: 原体失散
+  summary: 帝皇在泰拉秘密培育二十名原体，培育舱却被混沌诸神卷走，原体散落到银河各处的世界长大。
+  linked_slugs: []
+- id: tl-09
+  era: crusade
+  date: 约 798.M30
+  title: 大远征开始
+  summary: 帝皇以星际战士军团为先锋出征银河，在征途中逐一寻回原体，交给他们统领各自的军团。
+  linked_slugs: []
+- id: tl-10
+  era: crusade
+  date: 大远征期间
+  title: 第二、第十一军团被抹除
+  summary: 两个军团的一切记录从帝国档案中被删除，原因至今没有官方揭晓。
+  linked_slugs:
+    - legion-ii
+    - legion-xi
+- id: tl-11
+  era: crusade
+  date: 大远征后期
+  title: 莫纳克亚之辱
+  summary: 怀言者建起一座崇拜帝皇的城市，帝皇却下令极限战士把它夷为平地，并当众斥责罗嘉。
+  linked_slugs:
+    - event-monarchia
+    - legion-xvii
+    - legion-xiii
+- id: tl-12
+  era: crusade
+  date: 约 000.M31
+  title: 乌兰诺大胜
+  summary: 帝国击溃一个庞大的兽人帝国。帝皇册封荷鲁斯为战帅，自己返回泰拉。
+  linked_slugs:
+    - event-ullanor
+    - legion-xvi
+- id: tl-13
+  era: crusade
+  date: 约 001.M31
+  title: 尼凯亚议会
+  summary: 帝皇裁定禁止军团中的智库使用灵能，马格努斯在议会上败诉。
+  linked_slugs:
+    - event-nikaea
+    - legion-xv
+    - legion-vi
+- id: tl-14
+  era: heresy
+  date: 约 004.M31
+  title: 达文：战帅堕落
+  summary: 荷鲁斯在达文受了致命伤，被带进当地神殿疗伤，在幻境中接受了混沌诸神的条件。
+  linked_slugs:
+    - event-davin
+    - legion-xvi
+    - legion-xvii
+- id: tl-15
+  era: heresy
+  date: 约 005.M31
+  title: 普洛斯佩罗焚城
+  summary: 太空野狼奉命逮捕马格努斯，命令却被荷鲁斯改成了毁灭，千子的母星被焚毁。
+  linked_slugs:
+    - event-prospero
+    - legion-xv
+    - legion-vi
+- id: tl-16
+  era: heresy
+  date: 005.M31
+  title: 伊斯特万三号大屠杀
+  summary: 四个叛变军团从轨道上用病毒炸弹清洗自家的忠诚派，叛乱公开化。
+  linked_slugs:
+    - event-isstvan3
+    - legion-xvi
+    - legion-iii
+    - legion-xii
+    - legion-xiv
+- id: tl-17
+  era: heresy
+  date: 005.M31
+  title: 伊斯特万五号降落场大屠杀
+  summary: 七个军团登陆镇压，其中四个当场倒戈，忠诚派三个军团几乎全灭。
+  linked_slugs:
+    - event-isstvan5
+    - legion-x
+    - legion-xviii
+    - legion-xix
+    - legion-viii
+    - legion-iv
+    - legion-xvii
+    - legion-xx
+- id: tl-18
+  era: heresy
+  date: 约 005.M31
+  title: 卡尔斯之战
+  summary: 怀言者在卡尔斯偷袭毫无防备的极限战士，影子远征随即开始。
+  linked_slugs:
+    - event-calth
+    - legion-xiii
+    - legion-xvii
+- id: tl-19
+  era: heresy
+  date: 荷鲁斯之乱中期
+  title: 第二帝国
+  summary: 亚空间风暴把泰拉与外界隔绝。基里曼在马库拉格建立临时政权，以为泰拉已经陷落。
+  linked_slugs:
+    - event-secundus
+    - legion-xiii
+    - legion-ix
+    - legion-i
+- id: tl-20
+  era: heresy
+  date: 014.M31
+  title: 泰拉之围
+  summary: 叛军攻到皇宫城下。圣吉列斯战死，帝皇斩杀荷鲁斯，自己也受了致命伤，从此被安置在黄金王座上。
+  linked_slugs:
+    - event-siege
+    - legion-vii
+    - legion-ix
+    - legion-v
+    - legion-xvi
+    - legion-iv
+- id: tl-21
+  era: imperium
+  date: 014.M31 之后
+  title: 大清洗
+  summary: 忠诚派追击溃逃的叛军，把他们一直赶进恐惧之眼。
+  linked_slugs:
+    - event-scouring
+    - legion-xiii
+    - legion-xx
+    - legion-xix
+- id: tl-22
+  era: imperium
+  date: 约 021.M31
+  title: 第二次建军
+  summary: 军团按照《阿斯塔特圣典》拆分为千人规模的战团。
+  linked_slugs:
+    - event-founding2
+    - legion-xiii
+    - legion-vii
+- id: tl-23
+  era: imperium
+  date: 约 781.M31
+  title: 第一次黑色远征
+  summary: 阿巴顿率黑色军团第一次从恐惧之眼杀出。此后的一万年里，这样的远征一共有十三次。
+  linked_slugs:
+    - event-crusade1
+    - legion-xvi
+- id: tl-24
+  era: imperium
+  date: M36
+  title: 背叛时代
+  summary: 高领主维迪篡权，帝国陷入内战，后来被修女会与禁军推翻。此后国教不得再拥有“男性士兵”。
+  linked_slugs:
+    - event-apostasy
+- id: tl-25
+  era: imperium
+  date: 742.M41
+  title: 达摩克利斯湾远征
+  summary: 帝国第一次与钛帝国大规模交战。
+  linked_slugs:
+    - event-damocles
+    - faction-tau
+- id: tl-26
+  era: imperium
+  date: 745.M41
+  title: 巨兽舰队入侵
+  summary: 泰伦虫族第一次大规模入侵帝国。极限战士第一连在马库拉格之战中全员战死。
+  linked_slugs:
+    - event-behemoth
+    - legion-xiii
+    - faction-tyranids
+- id: tl-27
+  era: imperium
+  date: 901–912.M41
+  title: 巴达布战争
+  summary: 星界之爪战团公开反叛，战败后残部成为海盗团体“红色海盗”。
+  linked_slugs:
+    - event-badab
+- id: tl-28
+  era: imperium
+  date: 941.M41
+  title: 第二次亚玛基顿战争
+  summary: 加兹古尔率兽人入侵亚玛基顿。亚瑞克政委成名，最终由圣血天使与星界军守住了星球。
+  linked_slugs:
+    - event-armageddon2
+    - legion-ix
+    - faction-orks
+- id: tl-29
+  era: imperium
+  date: 998.M41
+  title: 第三次亚玛基顿战争
+  summary: 加兹古尔卷土重来，亚玛基顿变成一场旷日持久的绞肉机战争。
+  linked_slugs:
+    - event-armageddon3
+    - faction-orks
+- id: tl-30
+  era: m42
+  date: 999.M41
+  title: 第十三次黑色远征 · 凯迪亚陷落
+  summary: 阿巴顿用一座黑石要塞撞毁凯迪亚，这座防线支撑了一万年。
+  linked_slugs:
+    - event-cadia
+    - legion-xvi
+- id: tl-31
+  era: m42
+  date: 999.M41
+  title: 大裂隙撕开银河
+  summary: 亚空间裂隙横贯银河，把帝国分成“圣辉帝国”和“暗黑帝国”两半。
+  linked_slugs:
+    - event-rift
+- id: tl-32
+  era: m42
+  date: 999.M41
+  title: 基里曼复活 · 原铸战士登场
+  summary: 科尔与灵族先知伊芙蕾娜合力唤醒了基里曼，科尔研发了一万年的原铸星际战士也随之投入战场。
+  linked_slugs:
+    - event-guilliman
+    - legion-xiii
+    - faction-aeldari
+- id: tl-33
+  era: m42
+  date: M42 初
+  title: 无畏远征
+  summary: 基里曼以帝国摄政的身份发起大规模远征，前后持续约百年。
+  linked_slugs:
+    - event-indomitus
+    - legion-xiii
+- id: tl-34
+  era: m42
+  date: M42 初
+  title: 疫病战争
+  summary: 莫塔里安率死亡守卫入侵极限星域。
+  linked_slugs:
+    - event-plague
+    - legion-xiv
+    - legion-xiii
+- id: tl-35
+  era: m42
+  date: M42 初
+  title: 巴尔浩劫
+  summary: 泰伦利维坦舰队围攻圣血天使的母星巴尔，基里曼的援军及时赶到。
+  linked_slugs:
+    - event-baal
+    - legion-ix
+    - faction-tyranids
+- id: tl-36
+  era: m42
+  date: M42（2022–23年出版）
+  title: 预兆之舟 · 狮王归来
+  summary: 阿巴顿在多个战区同时发动攻势，狮王莱恩·艾尔庄森在这段时期重新现身。
+  linked_slugs:
+    - event-arks
+    - legion-i
+    - legion-xvi
+- id: tl-37
+  era: m42
+  date: M42（2026年出版）
+  title: 五百世界收复战
+  summary: 泰图斯奉基里曼之命收复极限战士的五百世界，与死灵作战；狮王也向基里曼发出了一条讯息。
+  linked_slugs:
+    - event-500
+    - legion-xiii
+    - legion-i
+    - faction-necrons
+- id: tl-38
+  era: m42
+  date: M42（2026年出版）
+  title: 重返亚玛基顿
+  summary: 亚瑞克政委重回亚玛基顿，迎击兽人军阀瓦兹达卡的“速度Waaagh!”。这条剧情衔接11版。
+  linked_slugs:
+    - event-armageddon4
+    - faction-orks

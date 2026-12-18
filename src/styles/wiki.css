@@ -1,0 +1,1053 @@
+/* Strict Basic Wikipedia + Oxford Dictionary Reference Theme: White · Black · Blue */
+:root {
+  --bg: #ffffff;
+  --surface: #f8f9fa;
+  --surface-2: #eaecf0;
+  --blue-tint: #eaf3ff;
+  --blue-border: #a3c2f0;
+  --ink: #202122;
+  --mute: #54595d;
+  --line: #c8ccd1;
+  --line-strong: #a2a9b1;
+  --link: #0645ad;
+  --link-hover: #003380;
+  --link-visited: #0b0080;
+  --redlink: #ba0000;
+  --serif: Georgia, "Linux Libertine", "Noto Serif SC", "Songti SC", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", "Noto Sans SC", "PingFang SC", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  scroll-padding-top: 64px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 14.5px/1.65 var(--sans);
+  overflow-x: clip;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--link-hover);
+}
+
+a.redlink {
+  color: var(--redlink);
+}
+
+h1, h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 0.45em;
+  line-height: 1.25;
+}
+
+h3, h4 {
+  font-family: var(--sans);
+  font-weight: 700;
+  color: var(--ink);
+  margin: 1.1em 0 0.4em;
+  line-height: 1.3;
+}
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+/* ---------- Minimal Single-Row Wikipedia Top Bar ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 18px;
+}
+
+.menu-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  color: var(--ink);
+  flex: none;
+}
+
+.menu-btn:hover {
+  background: var(--surface);
+  border-color: var(--line);
+}
+
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  color: var(--ink);
+  text-decoration: none;
+  flex: none;
+}
+
+.wordmark:hover {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.wordmark strong {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.wordmark span {
+  font-size: 11px;
+  color: var(--mute);
+}
+
+.search-wrap {
+  position: relative;
+  flex: 1 1 280px;
+  max-width: 460px;
+  margin-left: 8px;
+}
+
+.search-form {
+  display: flex;
+  width: 100%;
+}
+
+.search-input {
+  flex: 1;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-right: 0;
+  border-radius: 2px 0 0 2px;
+  background: var(--bg);
+  font-size: 14px;
+}
+
+.search-input:focus {
+  outline: 2px solid var(--link);
+  outline-offset: -1px;
+  z-index: 2;
+}
+
+.search-submit {
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0 2px 2px 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-submit:hover {
+  background: var(--surface-2);
+}
+
+.suggest-box {
+  position: absolute;
+  top: 34px;
+  left: 0;
+  right: 0;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  z-index: 60;
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+.suggest-item {
+  display: block;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--surface-2);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.suggest-item:hover,
+.suggest-item.active {
+  background: var(--blue-tint);
+  text-decoration: none;
+}
+
+.suggest-item strong {
+  font-weight: 600;
+  color: var(--link);
+}
+
+.suggest-item small {
+  display: block;
+  font-size: 12px;
+  color: var(--mute);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.top-links {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+/* ---------- 2-Column Wikipedia Shell ---------- */
+.shell {
+  display: grid;
+  grid-template-columns: 224px minmax(0, 1fr);
+  min-height: calc(100vh - 52px);
+}
+
+.shell.sidebar-closed {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.sidebar {
+  background: var(--surface);
+  border-right: 1px solid var(--line);
+  padding: 16px 14px 36px;
+  font-size: 13.5px;
+}
+
+.sidebar-inner {
+  position: sticky;
+  top: 66px;
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+}
+
+.side-group {
+  margin-bottom: 18px;
+}
+
+.side-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mute);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+.side-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.side-list li {
+  margin: 3px 0;
+}
+
+.side-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 2px 4px;
+  border-radius: 2px;
+}
+
+.side-list a.current {
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--surface-2);
+}
+
+.side-count {
+  color: var(--mute);
+  font-size: 12px;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc-list li {
+  margin: 3px 0;
+}
+
+.toc-list li.lvl-3 {
+  padding-left: 14px;
+  font-size: 12.5px;
+}
+
+.toc-num {
+  color: var(--mute);
+  margin-right: 4px;
+}
+
+.main-col {
+  padding: 20px 28px 56px;
+  max-width: 1020px;
+  width: 100%;
+}
+
+/* ---------- Shared Utility Styles ---------- */
+.page-h1 {
+  font-size: 28px;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+}
+
+.section-h2 {
+  font-size: 21px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+  margin-top: 24px;
+  margin-bottom: 10px;
+}
+
+.mute {
+  color: var(--mute);
+}
+
+.small {
+  font-size: 13px;
+}
+
+.mono {
+  font-family: var(--mono);
+  font-size: 12.5px;
+}
+
+.tag-plain {
+  display: inline-block;
+  font-size: 12px;
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 2px;
+  margin-right: 6px;
+}
+
+.tag-blue {
+  display: inline-block;
+  font-size: 12px;
+  padding: 1px 6px;
+  border: 1px solid var(--blue-border);
+  background: var(--blue-tint);
+  color: var(--link);
+  border-radius: 2px;
+  margin-right: 6px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 2px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn:hover {
+  background: var(--surface-2);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--link);
+  border-color: var(--link);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--link-hover);
+  color: #ffffff;
+}
+
+.btn[aria-pressed="true"] {
+  background: var(--blue-tint);
+  border-color: var(--link);
+  color: var(--link);
+  font-weight: 600;
+}
+
+.notice-box {
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--link);
+  background: var(--surface);
+  padding: 8px 12px;
+  margin: 10px 0 14px;
+  font-size: 13.5px;
+}
+
+/* ---------- Wikipedia Main Page (White / Black / Blue) ---------- */
+.mp-welcome {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 16px 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 16px 24px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.mp-welcome h1 {
+  font-size: 24px;
+  margin: 0 0 4px;
+}
+
+.mp-welcome p {
+  margin: 2px 0;
+  font-size: 13.5px;
+  color: var(--mute);
+}
+
+.mp-portals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 16px;
+  font-size: 13.5px;
+  margin: 0;
+  padding-left: 16px;
+}
+
+.mp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.mp-box {
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.mp-box-h {
+  background: var(--blue-tint);
+  border-bottom: 1px solid var(--blue-border);
+  padding: 6px 12px;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mp-box-h a {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 400;
+}
+
+.mp-box-b {
+  padding: 12px 14px;
+  font-size: 14px;
+}
+
+.mp-box-b ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.mp-box-b li {
+  margin-bottom: 6px;
+}
+
+.mp-tfa-img {
+  float: left;
+  width: 112px;
+  margin: 2px 14px 8px 0;
+  border: 1px solid var(--line);
+}
+
+.mp-oed {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  margin-bottom: 16px;
+}
+
+.mp-oed .mp-box-h {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--line);
+}
+
+.mp-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+  gap: 10px;
+}
+
+.mp-gallery a {
+  display: block;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 4px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.mp-gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* ---------- Entry Page (Wikipedia × OED) ---------- */
+.breadcrumbs {
+  font-size: 12.5px;
+  color: var(--mute);
+  margin-bottom: 8px;
+}
+
+.ns-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1px solid var(--line-strong);
+  margin-bottom: 14px;
+  gap: 8px;
+}
+
+.ns-tab-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.ns-tab {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 6px 10px;
+  font-size: 13.5px;
+  color: var(--link);
+  cursor: pointer;
+  margin-bottom: -1px;
+}
+
+.ns-tab:hover {
+  border-bottom-color: var(--blue-border);
+  text-decoration: none;
+}
+
+.ns-tab.active {
+  color: var(--ink);
+  font-weight: 700;
+  border-bottom-color: var(--ink);
+}
+
+.oed-headword {
+  margin-bottom: 14px;
+}
+
+.oed-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 5px;
+}
+
+.oed-title-row h1 {
+  font-size: 29px;
+  margin: 0;
+}
+
+.oed-en {
+  font-family: var(--serif);
+  font-size: 17px;
+  color: var(--mute);
+}
+
+.oed-sub {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--mute);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+/* Wikipedia Right-Floated Infobox */
+.infobox {
+  float: right;
+  clear: right;
+  width: 280px;
+  margin: 0 0 16px 22px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-size: 13px;
+  border-collapse: collapse;
+}
+
+.infobox-title {
+  background: var(--blue-tint);
+  border-bottom: 1px solid var(--blue-border);
+  padding: 7px 10px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 14.5px;
+}
+
+.infobox-media {
+  text-align: center;
+  padding: 8px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.infobox-media img {
+  max-width: 100%;
+  max-height: 310px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  display: block;
+  margin: 0 auto;
+}
+
+.infobox-caption {
+  font-size: 12px;
+  color: var(--mute);
+  margin-top: 4px;
+}
+
+.infobox th,
+.infobox td {
+  padding: 5px 8px;
+  border-top: 1px solid var(--line);
+  vertical-align: top;
+  text-align: left;
+}
+
+.infobox th {
+  width: 34%;
+  color: var(--ink);
+  font-weight: 600;
+  background: var(--surface);
+}
+
+.infobox td {
+  background: var(--bg);
+}
+
+.article-body {
+  font-size: 15px;
+  line-height: 1.72;
+}
+
+.article-body p {
+  margin: 0 0 0.85em;
+}
+
+.article-body ul,
+.article-body ol {
+  margin: 0.3em 0 0.9em;
+  padding-left: 1.5em;
+}
+
+.article-body li {
+  margin-bottom: 4px;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Cambridge Dictionary Senses, Guidewords & Examples */
+.cd-block {
+  border-top: 2px solid var(--link);
+  margin: 14px 0 18px;
+  padding-top: 10px;
+}
+
+.cd-guideword {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  background: var(--blue-tint);
+  border: 1px solid var(--blue-border);
+  padding: 5px 10px;
+  margin-bottom: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.cd-era-pill {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border: 1px solid var(--link);
+  background: var(--bg);
+  color: var(--link);
+  border-radius: 2px;
+}
+
+.cd-def {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 4px 0 8px;
+}
+
+.cd-examples {
+  list-style: none;
+  margin: 4px 0 10px;
+  padding: 0 0 0 14px;
+  border-left: 2px solid var(--line);
+}
+
+.cd-examples li {
+  margin-bottom: 6px;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.cd-smart-vocab {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 10px 14px;
+  margin-top: 16px;
+}
+
+.cd-smart-vocab h4 {
+  margin: 0 0 8px;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.cd-vocab-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-size: 13.5px;
+}
+
+/* Footnotes, Navbox, Category Bar */
+.ref-list {
+  font-size: 13.5px;
+  padding-left: 22px;
+}
+
+.ref-list li {
+  margin-bottom: 6px;
+}
+
+.navbox {
+  margin-top: 24px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-size: 13px;
+}
+
+.navbox-h {
+  background: var(--blue-tint);
+  border-bottom: 1px solid var(--blue-border);
+  padding: 5px 10px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbox-b {
+  padding: 8px 12px;
+  line-height: 1.8;
+}
+
+.navbox-b a.current {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.navbox-sep {
+  color: var(--mute);
+  margin: 0 7px;
+}
+
+.cat-bar {
+  margin-top: 18px;
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-size: 13px;
+}
+
+.cat-bar strong {
+  margin-right: 8px;
+}
+
+/* ---------- Tables (Wikipedia wikitable) ---------- */
+.wikitable {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg);
+  font-size: 13.5px;
+  margin: 12px 0;
+}
+
+.wikitable th,
+.wikitable td {
+  border: 1px solid var(--line-strong);
+  padding: 7px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.wikitable th {
+  background: var(--surface-2);
+  font-weight: 700;
+}
+
+.wikitable tr:nth-child(even) td {
+  background: #fcfcfd;
+}
+
+/* ---------- Category Tree, Browse, Timeline, Graph ---------- */
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 14px;
+}
+
+.cat-tree-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.cat-box {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 10px 14px;
+}
+
+.cat-box h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  border-bottom: 1px solid var(--surface-2);
+  padding-bottom: 4px;
+}
+
+.cat-box ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  font-size: 13.5px;
+}
+
+.az-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 10px 0 14px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.az-bar button {
+  min-width: 28px;
+  padding: 2px 6px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  cursor: pointer;
+  font-size: 12.5px;
+}
+
+.az-bar button.active {
+  background: var(--link);
+  border-color: var(--link);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.search-hit {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--surface-2);
+}
+
+.search-hit mark {
+  background: var(--blue-tint);
+  color: var(--ink);
+  font-weight: 600;
+  padding: 0 2px;
+}
+
+.tl-item {
+  border-left: 2px solid var(--line-strong);
+  padding: 4px 0 14px 16px;
+  margin-left: 6px;
+  position: relative;
+}
+
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 9px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--link);
+}
+
+.tl-date {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+/* Modal (Cite) */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.modal-panel {
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  max-width: 620px;
+  width: 100%;
+  padding: 16px 20px;
+}
+
+.cite-block {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 4px 0 10px;
+}
+
+/* Local Editor */
+.editor-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.field {
+  margin-bottom: 10px;
+}
+
+.field label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--mute);
+  margin-bottom: 3px;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  background: var(--bg);
+}
+
+/* Relation Graph SVG */
+.graph-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.site-footer {
+  margin-top: 36px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  color: var(--mute);
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 10px 16px;
+  }
+  .sidebar-inner {
+    position: static;
+    max-height: none;
+  }
+  .mp-welcome,
+  .mp-grid,
+  .editor-grid {
+    grid-template-columns: 1fr;
+  }
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 16px 0;
+  }
+  .top-links {
+    display: none;
+  }
+  .main-col {
+    padding: 16px 16px 40px;
+  }
+}

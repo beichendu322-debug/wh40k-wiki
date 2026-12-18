@@ -1,0 +1,447 @@
+- source: legion-i
+  target: event-secundus
+  label: 参战 / 相关事件
+- source: legion-i
+  target: event-arks
+  label: 参战 / 相关事件
+- source: legion-i
+  target: event-500
+  label: 参战 / 相关事件
+- source: legion-iii
+  target: event-isstvan3
+  label: 参战 / 相关事件
+- source: legion-iii
+  target: event-isstvan5
+  label: 参战 / 相关事件
+- source: legion-iii
+  target: event-siege
+  label: 参战 / 相关事件
+- source: legion-iii
+  target: faction-slaanesh
+  label: 信仰 / 隶属势力
+- source: legion-iv
+  target: event-isstvan5
+  label: 参战 / 相关事件
+- source: legion-iv
+  target: event-siege
+  label: 参战 / 相关事件
+- source: legion-iv
+  target: faction-undivided
+  label: 信仰 / 隶属势力
+- source: legion-v
+  target: event-siege
+  label: 参战 / 相关事件
+- source: legion-vi
+  target: event-prospero
+  label: 参战 / 相关事件
+- source: legion-vi
+  target: event-nikaea
+  label: 参战 / 相关事件
+- source: legion-vi
+  target: event-founding2
+  label: 参战 / 相关事件
+- source: legion-vii
+  target: event-siege
+  label: 参战 / 相关事件
+- source: legion-vii
+  target: event-founding2
+  label: 参战 / 相关事件
+- source: legion-viii
+  target: event-isstvan5
+  label: 参战 / 相关事件
+- source: legion-ix
+  target: event-secundus
+  label: 参战 / 相关事件
+- source: legion-ix
+  target: event-siege
+  label: 参战 / 相关事件
+- source: legion-ix
+  target: event-armageddon2
+  label: 参战 / 相关事件
+- source: legion-ix
+  target: event-baal
+  label: 参战 / 相关事件
+- source: legion-x
+  target: event-isstvan5
+  label: 参战 / 相关事件
+- source: legion-xii
+  target: event-isstvan3
+  label: 参战 / 相关事件
+- source: legion-xii
+  target: event-siege
+  label: 参战 / 相关事件
+- source: legion-xii
+  target: event-arks
+  label: 参战 / 相关事件
+- source: legion-xii
+  target: faction-khorne
+  label: 信仰 / 隶属势力
+- source: legion-xiii
+  target: event-monarchia
+  label: 参战 / 相关事件
+- source: legion-xiii
+  target: event-calth
+  label: 参战 / 相关事件
+- source: legion-xiii
+  target: event-secundus
+  label: 参战 / 相关事件
+- source: legion-xiii
+  target: event-founding2
+  label: 参战 / 相关事件
+- source: legion-xiii
+  target: event-behemoth
+  label: 参战 / 相关事件
+- source: legion-xiii
+  target: event-guilliman
+  label: 参战 / 相关事件
+- source: legion-xiii
+  target: event-indomitus
+  label: 参战 / 相关事件
+- source: legion-xiii
+  target: event-plague
+  label: 参战 / 相关事件
+- source: legion-xiii
+  target: event-500
+  label: 参战 / 相关事件
+- source: legion-xiv
+  target: event-isstvan3
+  label: 参战 / 相关事件
+- source: legion-xiv
+  target: event-siege
+  label: 参战 / 相关事件
+- source: legion-xiv
+  target: event-plague
+  label: 参战 / 相关事件
+- source: legion-xiv
+  target: faction-nurgle
+  label: 信仰 / 隶属势力
+- source: legion-xv
+  target: event-nikaea
+  label: 参战 / 相关事件
+- source: legion-xv
+  target: event-prospero
+  label: 参战 / 相关事件
+- source: legion-xv
+  target: faction-tzeentch
+  label: 信仰 / 隶属势力
+- source: legion-xvi
+  target: event-ullanor
+  label: 参战 / 相关事件
+- source: legion-xvi
+  target: event-davin
+  label: 参战 / 相关事件
+- source: legion-xvi
+  target: event-isstvan3
+  label: 参战 / 相关事件
+- source: legion-xvi
+  target: event-siege
+  label: 参战 / 相关事件
+- source: legion-xvi
+  target: event-crusade1
+  label: 参战 / 相关事件
+- source: legion-xvi
+  target: event-cadia
+  label: 参战 / 相关事件
+- source: legion-xvi
+  target: event-arks
+  label: 参战 / 相关事件
+- source: legion-xvi
+  target: faction-undivided
+  label: 信仰 / 隶属势力
+- source: legion-xvii
+  target: event-monarchia
+  label: 参战 / 相关事件
+- source: legion-xvii
+  target: event-davin
+  label: 参战 / 相关事件
+- source: legion-xvii
+  target: event-isstvan5
+  label: 参战 / 相关事件
+- source: legion-xvii
+  target: event-calth
+  label: 参战 / 相关事件
+- source: legion-xvii
+  target: faction-undivided
+  label: 信仰 / 隶属势力
+- source: legion-xviii
+  target: event-isstvan5
+  label: 参战 / 相关事件
+- source: legion-xix
+  target: event-isstvan5
+  label: 参战 / 相关事件
+- source: legion-xix
+  target: event-scouring
+  label: 参战 / 相关事件
+- source: legion-xx
+  target: event-isstvan5
+  label: 参战 / 相关事件
+- source: legion-xx
+  target: event-scouring
+  label: 参战 / 相关事件
+- source: event-fall
+  target: faction-aeldari
+  label: 相关势力
+- source: event-fall
+  target: faction-slaanesh
+  label: 相关势力
+- source: event-monarchia
+  target: legion-xvii
+  label: 相关军团
+- source: event-monarchia
+  target: legion-xiii
+  label: 相关军团
+- source: event-ullanor
+  target: legion-xvi
+  label: 相关军团
+- source: event-ullanor
+  target: faction-orks
+  label: 相关势力
+- source: event-nikaea
+  target: legion-xv
+  label: 相关军团
+- source: event-nikaea
+  target: legion-vi
+  label: 相关军团
+- source: event-nikaea
+  target: legion-xvii
+  label: 相关军团
+- source: event-davin
+  target: legion-xvi
+  label: 相关军团
+- source: event-davin
+  target: legion-xvii
+  label: 相关军团
+- source: event-prospero
+  target: legion-xv
+  label: 相关军团
+- source: event-prospero
+  target: legion-vi
+  label: 相关军团
+- source: event-prospero
+  target: faction-tzeentch
+  label: 相关势力
+- source: event-isstvan3
+  target: legion-xvi
+  label: 相关军团
+- source: event-isstvan3
+  target: legion-iii
+  label: 相关军团
+- source: event-isstvan3
+  target: legion-xii
+  label: 相关军团
+- source: event-isstvan3
+  target: legion-xiv
+  label: 相关军团
+- source: event-isstvan5
+  target: legion-x
+  label: 相关军团
+- source: event-isstvan5
+  target: legion-xviii
+  label: 相关军团
+- source: event-isstvan5
+  target: legion-xix
+  label: 相关军团
+- source: event-isstvan5
+  target: legion-viii
+  label: 相关军团
+- source: event-isstvan5
+  target: legion-iv
+  label: 相关军团
+- source: event-isstvan5
+  target: legion-xvii
+  label: 相关军团
+- source: event-isstvan5
+  target: legion-xx
+  label: 相关军团
+- source: event-isstvan5
+  target: legion-iii
+  label: 相关军团
+- source: event-calth
+  target: legion-xiii
+  label: 相关军团
+- source: event-calth
+  target: legion-xvii
+  label: 相关军团
+- source: event-secundus
+  target: legion-xiii
+  label: 相关军团
+- source: event-secundus
+  target: legion-ix
+  label: 相关军团
+- source: event-secundus
+  target: legion-i
+  label: 相关军团
+- source: event-siege
+  target: legion-vii
+  label: 相关军团
+- source: event-siege
+  target: legion-ix
+  label: 相关军团
+- source: event-siege
+  target: legion-v
+  label: 相关军团
+- source: event-siege
+  target: legion-xvi
+  label: 相关军团
+- source: event-siege
+  target: legion-iv
+  label: 相关军团
+- source: event-siege
+  target: legion-xii
+  label: 相关军团
+- source: event-siege
+  target: legion-xiv
+  label: 相关军团
+- source: event-siege
+  target: legion-iii
+  label: 相关军团
+- source: event-scouring
+  target: legion-xiii
+  label: 相关军团
+- source: event-scouring
+  target: legion-xx
+  label: 相关军团
+- source: event-scouring
+  target: legion-i
+  label: 相关军团
+- source: event-scouring
+  target: legion-xix
+  label: 相关军团
+- source: event-founding2
+  target: legion-xiii
+  label: 相关军团
+- source: event-founding2
+  target: legion-vii
+  label: 相关军团
+- source: event-founding2
+  target: legion-vi
+  label: 相关军团
+- source: event-crusade1
+  target: legion-xvi
+  label: 相关军团
+- source: event-damocles
+  target: faction-tau
+  label: 相关势力
+- source: event-behemoth
+  target: legion-xiii
+  label: 相关军团
+- source: event-behemoth
+  target: faction-tyranids
+  label: 相关势力
+- source: event-armageddon2
+  target: legion-ix
+  label: 相关军团
+- source: event-armageddon2
+  target: faction-orks
+  label: 相关势力
+- source: event-armageddon3
+  target: faction-orks
+  label: 相关势力
+- source: event-cadia
+  target: legion-xvi
+  label: 相关军团
+- source: event-guilliman
+  target: legion-xiii
+  label: 相关军团
+- source: event-guilliman
+  target: faction-aeldari
+  label: 相关势力
+- source: event-indomitus
+  target: legion-xiii
+  label: 相关军团
+- source: event-plague
+  target: legion-xiv
+  label: 相关军团
+- source: event-plague
+  target: legion-xiii
+  label: 相关军团
+- source: event-plague
+  target: faction-nurgle
+  label: 相关势力
+- source: event-baal
+  target: legion-ix
+  label: 相关军团
+- source: event-baal
+  target: faction-tyranids
+  label: 相关势力
+- source: event-arks
+  target: legion-i
+  label: 相关军团
+- source: event-arks
+  target: legion-xvi
+  label: 相关军团
+- source: event-arks
+  target: legion-xii
+  label: 相关军团
+- source: event-500
+  target: legion-xiii
+  label: 相关军团
+- source: event-500
+  target: legion-i
+  label: 相关军团
+- source: event-500
+  target: faction-necrons
+  label: 相关势力
+- source: event-armageddon4
+  target: faction-orks
+  label: 相关势力
+- source: faction-khorne
+  target: legion-xii
+  label: 关联军团
+- source: faction-nurgle
+  target: legion-xiv
+  label: 关联军团
+- source: faction-nurgle
+  target: event-plague
+  label: 相关战役
+- source: faction-tzeentch
+  target: legion-xv
+  label: 关联军团
+- source: faction-tzeentch
+  target: event-prospero
+  label: 相关战役
+- source: faction-slaanesh
+  target: legion-iii
+  label: 关联军团
+- source: faction-slaanesh
+  target: event-fall
+  label: 相关战役
+- source: faction-undivided
+  target: legion-xvi
+  label: 关联军团
+- source: faction-undivided
+  target: legion-iv
+  label: 关联军团
+- source: faction-undivided
+  target: legion-xvii
+  label: 关联军团
+- source: faction-aeldari
+  target: event-fall
+  label: 相关战役
+- source: faction-aeldari
+  target: event-guilliman
+  label: 相关战役
+- source: faction-orks
+  target: event-ullanor
+  label: 相关战役
+- source: faction-orks
+  target: event-armageddon2
+  label: 相关战役
+- source: faction-orks
+  target: event-armageddon3
+  label: 相关战役
+- source: faction-orks
+  target: event-armageddon4
+  label: 相关战役
+- source: faction-necrons
+  target: event-500
+  label: 相关战役
+- source: faction-tau
+  target: event-damocles
+  label: 相关战役
+- source: faction-tyranids
+  target: event-behemoth
+  label: 相关战役
+- source: faction-tyranids
+  target: event-baal
+  label: 相关战役
